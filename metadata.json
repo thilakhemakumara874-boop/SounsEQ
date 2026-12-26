@@ -1,0 +1,6 @@
+{
+  "name": "Sonus EQ",
+  "description": "Real-time 10-band media output equalizer with preamp, tone, balance, stereo expand, limiter, and studio reverb.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
